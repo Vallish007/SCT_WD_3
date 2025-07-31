@@ -1,0 +1,85 @@
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --container-bg: #fff;
+  --option-bg: #f1f1f1;
+  --hover-bg: #cce7ff;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #e0c3fc, #8ec5fc);
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.1);
+  width: 95%;
+  max-width: 600px;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+input[type="text"], button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.question-box {
+  margin: 20px 0;
+}
+
+.options label {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  background: #f1f1f1;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.options label:hover {
+  background: #cce7ff;
+}
+
+.timer {
+  color: red;
+  font-weight: bold;
+}
+
+.summary {
+  margin-top: 20px;
+  font-size: 16px;
+  white-space: pre-wrap;
+}
+
+.download-btn {
+  background: green;
+  margin-top: 10px;
+}

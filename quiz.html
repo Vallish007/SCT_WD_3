@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pro Quiz Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container" id="introScreen">
+  <h2>🔥 Dynamic Quiz Game</h2>
+  <p>Enter a topic to start:</p>
+  <input type="text" id="topicInput" placeholder="e.g., Space, Cricket, India" />
+  <button onclick="startQuiz()">Start Quiz</button>
+</div>
+
+<div class="container" id="quizScreen" style="display:none;">
+  <h3 id="quizTopic"></h3>
+  <div class="timer">Time left: <span id="timer">20</span>s</div>
+  <div class="question-box">
+    <h4 id="questionText">Question here</h4>
+    <div class="options" id="optionsContainer"></div>
+  </div>
+  <button onclick="submitAnswer()">Next</button>
+</div>
+
+<div class="container" id="resultScreen" style="display:none;">
+  <h2>✅ Quiz Complete</h2>
+  <div id="scoreResult"></div>
+  <div id="highScoreText"></div>
+  <div class="summary" id="answerSummary"></div>
+  <button onclick="downloadSummary()" class="download-btn">📥 Download Summary</button>
+  <button onclick="restart()">🔄 Restart</button>
+</div>
+
+<!-- Sound Effects -->
+<audio id="correctSound" src="correctanswer.mp3" preload="auto"></audio>
+<audio id="wrongSound" src="wronganswer.mp3" preload="auto"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
