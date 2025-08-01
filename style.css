@@ -7,13 +7,20 @@
 }
 
 body {
-  font-family: 'Segoe UI', sans-serif;
-  background: linear-gradient(135deg, #e0c3fc, #8ec5fc);
+  font-family: 'Segoe UI','oswald', sans-serif;
+  /*background: linear-gradient(135deg, #e0c3fc, #8ec5fc);*/
   margin: 0;
   padding: 20px;
   display: flex;
+  justify-content: center;
   flex-direction: column;
   align-items: center;
+   min-height: 100vh;
+  background-image: url('10740576.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: background-color 0.3s ease;
 }
 
 .container {

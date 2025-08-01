@@ -15,11 +15,19 @@ const pool = {
   ],
   india: [
     { question: "Father of the Nation?", options: ["Mahatma Gandhi", "Bose"], answer: "Mahatma Gandhi" },
-    { question: "National bird of India?", options: ["Peacock", "Sparrow"], answer: "Peacock" },
+    { question: "National bird of India?", options: ["Sparrow", "Peacock"], answer: "Peacock" },
     { question: "Independence Day?", options: ["15 August", "26 Jan"], answer: "15 August" },
-    { question: "Currency of India?", options: ["Rupee", "Dollar"], answer: "Rupee" },
+    { question: "Currency of India?", options: ["Dollar", "Rupee"], answer: "Rupee" },
     { question: "Longest river?", options: ["Ganga", "Yamuna"], answer: "Ganga" }
+  ],
+  gk: [
+  { question: "Which is the largest continent in the world?", options: ["Africa", "Asia", "Europe", "Australia"], answer: "Asia" },
+  { question: "Who is the author of 'Harry Potter' series?", options: ["J.K. Rowling", "George R.R. Martin", "C.S. Lewis", "Stephen King"], answer: "J.K. Rowling" },
+  { question: "What is the smallest prime number?", options: ["0", "1", "2", "3"], answer: "2" },
+  { question: "Which language has the most native speakers in the world?", options: ["English", "Spanish", "Mandarin Chinese", "Hindi"], answer: "Mandarin Chinese" },
+  { question: "How many sides does a hexagon have?", options: ["4", "5", "6", "8"], answer: "6" }
   ]
+
 };
 
 let topic = "", timerInterval, timeLeft = 20;
